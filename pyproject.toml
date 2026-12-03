@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-swarm"
+dynamic = ["version"]
+description = "mini-swe-agent, but with more agents: a minimal agent swarm"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["nlp", "agents", "code"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "mini-swe-agent>=2.4.6,<2.5",   # its agents, models, environments and configs are the ones mini-swarm runs
+    "pyyaml",
+    "pydantic>=2.0",
+    "rich",
+    "typer",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+swarm = "miniswarm.run.swarm:app"
+mini-swarm = "miniswarm.run.swarm:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+miniswarm = ["queue/units.sh"]
+
+[tool.setuptools.dynamic]
+version = { attr = "miniswarm.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

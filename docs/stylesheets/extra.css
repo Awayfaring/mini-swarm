@@ -1,0 +1,4 @@
+:root, [data-md-color-scheme="default"] { --md-primary-fg-color: #2350af; --md-primary-fg-color--dark: #1a3f87; }
+[data-md-color-scheme="slate"] { --md-primary-fg-color: #17243a; --md-default-bg-color: #111b2d; }
+.hero { text-align: center; margin: 0 0 1.5rem; }
+.hero img { max-width: 100%; }

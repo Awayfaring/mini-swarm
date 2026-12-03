@@ -1,0 +1,39 @@
+site_name: mini-swarm
+site_description: mini-swe-agent, but with more agents
+site_url: https://awayfaring.github.io/mini-swarm/
+repo_url: https://github.com/Awayfaring/mini-swarm
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  favicon: assets/favicon.png
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: deep orange
+      toggle: {icon: material/weather-night, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: deep orange
+      toggle: {icon: material/weather-sunny, name: Switch to light mode}
+  features:
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - toc:
+      permalink: true
+nav:
+  - Overview: index.md
+  - Usage: usage.md
+  - Configuration: config.md
+  - Work queue: QUEUE.md
+  - Differences from mini: MINI_PARITY.md
