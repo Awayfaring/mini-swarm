@@ -4,7 +4,7 @@ A minimal multi-agent baseline: several [mini-swe-agent](https://github.com/SWE-
 on one checkout, sharing a task queue.
 
 ```bash
-pip install git+https://github.com/Awayfaring/mini-swarm.git
+pip install mini-swarm
 swarm -m openai/gpt-5 -t "Fix the failing tests"                 # one agent: exactly mini
 swarm -m openai/gpt-5 -n 5 --compact -t "Find and fix the bugs"  # a swarm of 5
 ```
